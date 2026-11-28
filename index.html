@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090005" />
+  <title>حاجة صغيرة من قلبي ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient"></div>
+  <div class="floating-hearts" aria-hidden="true">
+    <span>♥</span><span>♡</span><span>♥</span><span>♡</span><span>♥</span><span>♡</span>
+  </div>
+
+  <main class="shell">
+    <section class="panel login-panel" id="loginCard">
+      <div class="seal">♥</div>
+      <p class="kicker">رسالة صغيرة… لشخص كبير في قلبي</p>
+      <h1>في مفاجأة مستنياكي</h1>
+      <p class="subline">بس الأول،证明ي إن الرسالة وصلت لصاحبتها الصح.</p>
+      <form id="passwordForm">
+        <label for="passwordInput">الباسورد</label>
+        <input id="passwordInput" type="password" inputmode="text"
+               placeholder="اكتبي الباسورد هنا" autocomplete="off" />
+        <button type="submit">افتحي رسالتك <span>♥</span></button>
+      </form>
+      <p class="error" id="errorMessage" aria-live="polite"></p>
+      <p class="tiny-note">مش كل الكلام بيتقال… بعضه بيتكتب من القلب.</p>
+    </section>
+
+    <section class="panel letter-panel hidden" id="loveCard">
+      <div class="top-heart">♥</div>
+      <p class="kicker">إلى صاحبة أجمل صدفة</p>
+      <h1>إلى انوووجتيي</h1>
+      <div class="ornament"><span></span> ♥ <span></span></div>
+      <p class="letter">
+        أنتِ مش مجرد شخص بحبه؛ أنتِ الجزء الحلو من كل حاجة،
+        والصدفة اللي كل يوم بحمد ربنا إنها حصلت.
+        <br><br>
+        لو كان الاختيار بإيدي من البداية، كنت هختارك برضه،
+        ولو شوفت الدنيا كلها، هفضل أدور على حاجة تشبهك…
+        ومش هلاقي.
+        <br><br>
+        بحبك يا انوووجتيي، أكتر من الكلام اللي ممكن يوصفه. 😍❤️
+      </p>
+      <p class="signature">من قلبي… ليكي إنتِ وبس</p>
+      <button class="music-button" id="musicButton" type="button">
+        <span class="music-icon">Ⅱ</span> إيقاف الأغنية
+      </button>
+      <p class="music-note" id="musicNote">خلي الأغنية تكمل الحكاية 🎶</p>
+    </section>
+    <footer>اتعملت بحب، مخصوص عشانك <span>♥</span></footer>
+  </main>
+
+  <audio id="loveSong" src="song.mp3" preload="auto" loop></audio>
+  <script src="script.js"></script>
+</body>
+</html>
